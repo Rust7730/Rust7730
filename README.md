@@ -2,8 +2,6 @@
 <h1 align="center">Hi 👋, I'm Rodolfo Ramírez Reyes</h1>
 <h3 align="center">A passionate Backend developer from Chiapas</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rust7730" alt="rust7730" /></a> </p>
-
 ## I'am a student from [UP Chiapas](https://www.upchiapas.edu.mx/)
 - 🔭 I’m currently working on [Bon voyage](https://github.com/luvips/bonvoyage-backend.git)
 
